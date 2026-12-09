@@ -2,7 +2,7 @@
 
 <div align="center">
 	<p align="center">
-        📖 <b>[Paper Title]</b> Colon-X: Advancing Intelligent Colonoscopy toward Clinical Reasoning (<a href="https://arxiv.org/abs/2512.03667">🔗arXiv</a>, <a href="https://huggingface.co/papers/2512.03667">🤗Huggingface</a>, <a href="https://papers.cool/arxiv/2512.03667">📄CoolPapers</a>, <a href="https://youtu.be/UxZxwxfSHxE?si=_KtfUp4FTFA4_l9a">🎧YouTube Podcast</a>)
+        📖 <b>[Paper Title]</b> Colon-X: Advancing Intelligent Colonoscopy toward Multimodal Reasoning (<a href="https://arxiv.org/abs/2512.03667">🔗arXiv</a>, <a href="https://huggingface.co/papers/2512.03667">🤗Huggingface</a>, <a href="https://papers.cool/arxiv/2512.03667">📄CoolPapers</a>, <a href="https://youtu.be/UxZxwxfSHxE?si=_KtfUp4FTFA4_l9a">🎧YouTube Podcast</a>)
     </p>
 	<p align="center">
         🤝 <b>[Project members]</b> <a href="https://scholar.google.com/citations?user=oaxKYKUAAAAJ&hl=zh-CN&oi=ao">Ge-Peng Ji</a> (🇦🇺 Australian National University), <a href="https://github.com/Jancsi9981">Jingyi Liu</a> (🇨🇳 VCIP Lab, Nankai University), <a href="https://scholar.google.com/citations?user=kakwJ5QAAAAJ&hl=zh-CN&oi=ao">Deng-Ping Fan*</a> (🇨🇳 VCIP Lab, Nankai University), and <a href="https://scholar.google.com/citations?user=yMXs1WcAAAAJ&hl=zh-CN&oi=ao">Nick Barnes</a> (🇦🇺 Australian National University)
@@ -14,7 +14,7 @@
         🤖 <b>[Reasoning model]</b> The first R1-Styled thinking model, ColonR1, tailored for colonoscopy tasks  (<a href="https://drive.google.com/drive/folders/1mIo_3Lq4p15fBof75v3NSyNh75QZYCpu?usp=sharing">🔗Google Drive</a> & <a href="https://huggingface.co/ai4colonoscopy/ColonR1">🤗Huggingface</a>)
     </p>
 	<p align="center">
-        🔍 <b>[Keywords]</b> Multimodal Colonoscopy Analysis, Multimodal Understanding, Clinical Reasoning, Reinforcement Learning, Multimodal Benchmark, AI Healthcare, and Abdomen
+        🔍 <b>[Keywords]</b> Multimodal Colonoscopy Analysis, Multimodal Understanding, Multimodal Reasoning, Reinforcement Learning, Multimodal Benchmark, AI Healthcare, and Abdomen
     </p>
 	<p align="center">
         💬 <b>[Contact]</b> Our Colon-X project is ongoing. We would love to hear your questions and suggestions: <a href="mailto:gepengai.ji@gmail.com">📧gepengai.ji@gmail.com</a>. To track the latest updates, please follow our <a href="https://github.com/ai4colonoscopy">👍research gallery page</a>.
@@ -25,7 +25,7 @@
 <p align="center">
     <img src="./assets/teaser_figure.png"/> <br />
     <em> 
-    <b>Research roadmap of our Colon-X project.</b> Building upon the most comprehensive <u>multimodal colonoscopy dataset</u> (ColonVQA), we propel a pivotal transition in intelligent colonoscopy, evolving from <u>multimodal understanding</u> (ColonEval and ColonPert) to <u>clinical reasoning</u> (ColonReason and ColonR1). These efforts collectively illuminate the path to next-generation advances in clinical colonoscopy and broader medical applications.
+    <b>Research roadmap of our Colon-X project.</b> Building upon the most comprehensive <u>multimodal colonoscopy dataset</u> (ColonVQA), we propel a pivotal transition in intelligent colonoscopy, evolving from <u>multimodal understanding</u> (ColonEval and ColonPert) to <u>multimodal reasoning</u> (ColonReason and ColonR1). These efforts collectively illuminate the path to next-generation advances in multimodal colonoscopy and broader medical applications.
     </em>
 </p>
 
@@ -40,7 +40,7 @@
 ## ✨ Highlights -- "What do we contribute to the community?"
 
 > [!important]
-> 📌 **TL;DR “太长不看版”** -- Colonoscopy saves lives — but AI for colonoscopy is still far from intelligent. We are excited to launch the Colon-X project, an open initiative aimed at advancing multimodal intelligence in colonoscopy and beyond. Beyond serving as a community-wide data foundation, we're focused on a critical yet underexplored transition – evolving from multimodal understanding to clinical reasoning.
+> 📌 **TL;DR “太长不看版”** -- Colonoscopy saves lives — but AI for colonoscopy is still far from intelligent. We are excited to launch the Colon-X project, an open initiative aimed at advancing multimodal intelligence in colonoscopy and beyond. Beyond serving as a community-wide data foundation, we're focused on a critical yet underexplored transition – evolving from multimodal understanding to multimodal reasoning.
 
 
 ### 🌟 Highlight 1 -- ColonVQA
@@ -59,12 +59,12 @@
 	- 💡 **Generalizability:** *“可用性评估”* We introduce a clinically reviewed set, ColonEval, that assesses the generalizability of 22 multimodal large language models (MLLMs) across diverse colonoscopy tasks. Refer to [📝markdown guide](./docs/2-instructions-for-coloneval.md) to quickly start generalizability evaluation.
 	- 💡 **Reliability:** *“可靠性评估”* We introduce ColonPert to quantify robustness against human-induced perturbations. We identified a critical "text-dominance bias", where models are easily misled by implicit on-image text or explicit textual prompts. Refer to [📝markdown guide](./docs/3-instructions-for-colonpert.md) to quickly start reliability evaluation.
 
-### 🌟 Highlight 3 -- Clinical Reasoning
+### 🌟 Highlight 3 -- Multimodal Reasoning
 
-- **Motivation:** Although large reasoning models (eg., [o-series](https://openai.com/index/introducing-o3-and-o4-mini/), [DeepSeek-R1](https://www.nature.com/articles/s41586-025-09422-z)) have demonstrated impressive chain-of-thought capability in complex tasks, their potential in colonoscopy remains largely unexplored. This inspires us to advance this frontier beyond understanding toward clinical reasoning, through both data and model innovations.
+- **Motivation:** Although large reasoning models (eg., [o-series](https://openai.com/index/introducing-o3-and-o4-mini/), [DeepSeek-R1](https://www.nature.com/articles/s41586-025-09422-z)) have demonstrated impressive chain-of-thought capability in complex tasks, their potential in colonoscopy remains largely unexplored. This inspires us to advance this frontier beyond understanding toward multimodal reasoning, through both data and model innovations.
 
-- **Contribution:** Evolving multimodal understanding to clinical reasoning in intelligent colonoscopy *“进阶蜕变 -- 让结肠镜多模态大模型从理解能力进化为推理能力”*
-	- 💡 **ColonReason:** *“使用多专家辩论框架构建推理链条”* A clinically grounded reasoning dataset annotated through a multi-expert debating pipeline. It simulates a clinical peer discussion loop (interpretation, debating, self-reflection) to generate structured reasoning traces. Refer to [📝markdown guide](./docs/4-instructions-for-colonreason.md) to access the curated reasoning dataset.
+- **Contribution:** Evolving multimodal understanding to multimodal reasoning in intelligent colonoscopy *“进阶蜕变 -- 让结肠镜多模态大模型从理解能力进化为推理能力”*
+	- 💡 **ColonReason:** *“使用多专家辩论框架构建推理链条”* A reasoning-style dataset annotated through a multi-expert debating pipeline. It simulates a clinical peer discussion loop (interpretation, debating, self-reflection) to generate structured reasoning traces. Refer to [📝markdown guide](./docs/4-instructions-for-colonreason.md) to access the curated reasoning dataset.
 	- 💡 **ColonR1:** *“不仅要会决策，还要知道背后的原因”* The first R1-styled model tailored for colonoscopy, incorporating task-adaptive rewarding to accommodate diverse tasks. It employs self-evolving prompting to learn from past errors, achieving SOTA performance with only ~7.5K training samples. We provide a quick demo below to help you get started. More details can be found in [📝markdown guide](./docs/5-instructions-for-colonr1.md).
 
 
@@ -169,7 +169,7 @@ We urge users and developers to carefully review and validate the performance of
 Feel free to cite if you find the **Colon-X Project** useful for your work:
 
 	@article{ji2025colonx,
-	  title={Colon-X: Advancing Intelligent Colonoscopy toward Clinical Reasoning},
+	  title={Colon-X: Advancing Intelligent Colonoscopy toward Multimodal Reasoning},
 	  author={Ji, Ge-Peng and Liu, Jingyi and Fan, Deng-Ping and Barnes, Nick},
 	  journal={arXiv preprint arXiv:2512.03667},
 	  year={2025}
